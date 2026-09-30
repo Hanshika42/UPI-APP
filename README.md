@@ -59,4 +59,4 @@ Working front-end prototype. Features are demonstrated using simulated data.
 
 ## 👩‍💻 Repository
 
-GitHub: [Add your repository URL here]
+GitHub: https://github.com/Hanshika42/UPI-APP.git
