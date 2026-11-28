@@ -57,6 +57,6 @@ The fraud detection feature uses simple rule-based checks and should not be cons
 
 Working front-end prototype. Features are demonstrated using simulated data.
 
-## 👩‍💻 Repository
+## Repository
 
 GitHub: https://github.com/Hanshika42/UPI-APP.git
